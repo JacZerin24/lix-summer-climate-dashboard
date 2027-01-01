@@ -1,9 +1,9 @@
 {
   "station": "KGPT",
   "year": 2026,
-  "provisional": true,
+  "provisional": false,
   "dataThrough": "2026-09-30",
-  "lastUpdated": "2026-11-18T22:56:42+00:00",
+  "lastUpdated": "2027-01-01T12:49:36+00:00",
   "sources": {
     "dailyObservations": "NOAA/NCEI Daily Summaries; NWS daily CLI climate products as the provisional fallback; IEM daily summaries only when neither NCEI nor CLI has the value",
     "maximumHeatIndex": "IEM derived maximum feels-like temperature",
